@@ -1,0 +1,14 @@
+# Secrets
+secrets.h
+
+# Build output
+build/
+*.elf
+*.bin
+
+# Node (only matters if your dashboard uses npm)
+node_modules/
+
+# OS junk
+.DS_Store
+Thumbs.db
