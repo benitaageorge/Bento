@@ -1,0 +1,16 @@
+esp32 dev board
+0.96" oled 
+mpu 6050 accelerometer/gyro
+3 tactile push buttons
+lipo battery (3.7v, 500-1000 mAh)
+tp4056 charging module (usb c version)
+slide switch
+
+ds3231 rtc module (for time without wifi)
+
+breadboard/perf board
+wires
+soldering iron
+header pins
+10k resistors
+3d printed case
